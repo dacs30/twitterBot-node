@@ -17,7 +17,6 @@
   },
   "homepage": "https://github.com/dacs30/twitterBot#readme",
   "dependencies": {
-    "twit": "^2.2.11",
-    "twitter": "^1.7.1"
+    "twitter-api-v2": "^1.31.0"
   }
 }
